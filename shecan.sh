@@ -2,7 +2,7 @@
 
 # Configuration
 SERVICE_NAME="shecan-dns"
-DNS_SERVERS="185.51.200.2 178.22.122.100"
+DNS_SERVERS="185.51.200.1 178.22.122.101"
 CONFIG_FILE="/etc/systemd/resolved.conf"
 BACKUP_FILE="/etc/systemd/resolved.conf.bak"
 CUSTOM_DNS_FILE="/etc/dnsmasq.d/shecan-custom.conf"
